@@ -2,6 +2,15 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
+<script>
+// Same rule as the app: Vietnamese phones read Vietnamese, everyone else reads English.
+// ?lang=vi, or coming from another Vietnamese page of this site, stays here.
+(function(){
+  var from=document.referrer,site=location.origin+'/dau-app/';
+  var chose=/[?&]lang=vi\b/.test(location.search)||(from.indexOf(site)===0&&from.indexOf(site+'en/')!==0);
+  if(!chose&&!/^vi\b/i.test(navigator.language||''))location.replace('../en/delete-account/'+location.hash);
+})();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Xoá tài khoản Treasure · Treasure</title>
 <meta name="description" content="Cách xoá tài khoản Treasure và dữ liệu của bạn.">
@@ -49,6 +58,7 @@ footer{background:var(--mid);border-top:1px solid var(--line);padding:32px 0;fon
 footer p{margin:4px 0}
 @media(max-width:760px){.hero{grid-template-columns:1fr;padding:36px 0 28px}.hero svg{max-height:200px}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--muted);font-weight:600}.stack td:empty{display:none}}
+.lang{display:inline-block;font-size:14px;font-weight:600;margin-bottom:18px}
 </style>
 </head>
 <body>
@@ -57,6 +67,7 @@ footer p{margin:4px 0}
     <div class="hero" style="grid-template-columns:minmax(0,1fr)">
       <div>
         <a class="brand" href="../" style="text-decoration:none"><i>T</i>Treasure.</a>
+        <a class="lang" lang="en" hreflang="en" href="../en/delete-account/">English</a>
         <h1>Xoá tài khoản Treasure</h1>
         <p class="lead">Bạn có thể xoá tài khoản Treasure và dữ liệu của mình bất cứ lúc nào, trong ứng dụng hoặc qua email.</p>
         <p class="date">Cập nhật 19/12/2026 · Phát hành bởi TreasureTeam</p>

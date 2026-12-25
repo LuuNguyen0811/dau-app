@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Treasure</title>
+<meta name="description" content="Treasure: bury a moment right where it happened.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#1a1513;--mid:#221c19;--card:#2b2420;--line:#3a302a;--ink:#f2ede8;--soft:#d9d2cc;--muted:#a39a93;--amber:#f3bA3c;--amberInk:#2a1f05}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--soft);font:17px/1.65 Nunito,ui-rounded,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px}
+a{color:var(--amber)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{background:var(--mid);border-bottom:1px solid var(--line)}
+.hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:center;padding:56px 0 48px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;color:var(--ink);font-size:20px;margin-bottom:28px}
+.brand i{width:34px;height:34px;border-radius:10px;background:var(--amber);display:grid;place-items:center;color:var(--amberInk);font-style:normal}
+h1{font-size:clamp(34px,5vw,50px);line-height:1.05;color:var(--ink);margin:0 0 16px;font-weight:900}
+.lead{font-size:18px;max-width:34em;margin:0 0 18px}
+.date{color:var(--muted);font-size:15px}
+.hero svg{width:100%;height:auto;max-height:320px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding:0 0 40px}
+.facts a{display:block}.facts div{height:100%;background:var(--card);border-radius:16px;padding:16px}
+.facts b{display:block;color:var(--ink);font-size:17px;line-height:1.3;margin-bottom:4px}
+.facts span{font-size:14px;color:var(--muted);line-height:1.45;display:block}
+nav{position:static;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:6px;overflow-x:auto;padding:10px 20px;max-width:1040px;margin:0 auto}
+nav a{flex:none;text-decoration:none;color:var(--soft);font-size:14px;font-weight:600;padding:8px 12px;border-radius:999px;background:var(--card)}
+nav a:hover,nav a:focus-visible{background:var(--amber);color:var(--amberInk);outline:none}
+@media(min-width:900px){nav{position:sticky;top:0;z-index:2}}
+main{padding:24px 0 64px}
+section{max-width:720px;padding:28px 0;border-bottom:1px solid var(--line)}
+section:last-child{border:0}
+h2{color:var(--ink);font-size:26px;line-height:1.2;margin:0 0 14px;font-weight:800}
+h3{color:var(--ink);font-size:18px;margin:22px 0 6px;font-weight:800}
+ul{padding-left:1.2em;margin:8px 0}
+li{margin:6px 0}
+strong{color:var(--ink)}
+.no{background:var(--card);border-left:4px solid var(--amber);border-radius:0 12px 12px 0;padding:14px 18px;margin:18px 0;color:var(--ink)}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0}
+th,td{text-align:left;vertical-align:top;padding:10px 10px 10px 0;border-bottom:1px solid var(--line)}
+th{color:var(--muted);font-weight:600;font-size:14px}
+td:first-child{color:var(--ink);font-weight:700}
+footer{background:var(--mid);border-top:1px solid var(--line);padding:32px 0;font-size:15px;color:var(--muted)}
+footer p{margin:4px 0}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:36px 0 28px}.hero svg{max-height:200px}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--muted);font-weight:600}.stack td:empty{display:none}}
+.lang{display:inline-block;font-size:14px;font-weight:600;margin-bottom:18px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="hero" style="grid-template-columns:minmax(0,1fr)">
+      <div>
+        <div class="brand"><i>T</i>Treasure.</div>
+        <a class="lang" lang="vi" hreflang="vi" href="../?lang=vi">Tiếng Việt</a>
+        <h1>Bury a moment right where it happened.</h1>
+        <p class="lead">Treasure is an app for leaving photos, videos, voice recordings and messages at a real place. Friends can open them only when they get there.</p>
+        <p class="date">Published by TreasureTeam</p>
+      </div>
+    </div>
+    <div class="facts" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+      <a href="privacy/" style="text-decoration:none"><div><b>Privacy policy</b><span>The data we collect, what we use it for and how to delete it.</span></div></a>
+      <a href="terms/" style="text-decoration:none"><div><b>Terms of use</b><span>Rights to content, what is not allowed, reporting and blocking.</span></div></a>
+      <a href="../child-safety/#english" style="text-decoration:none"><div><b>Child safety</b><span>Our standards against child abuse and how to report it.</span></div></a>
+      <a href="delete-account/" style="text-decoration:none"><div><b>Delete your account</b><span>How to delete your account and data.</span></div></a>
+    </div>
+  </div>
+</header>
+<main class="wrap"><section><h2>Support</h2><p>For help, to report content, or for a request about your data, email <a href="mailto:luunguyen0811@gmail.com">luunguyen0811@gmail.com</a>.</p></section></main>
+<footer><div class="wrap">
+  <p>© 2026 TreasureTeam · <a href="./">Treasure</a> · <a href="privacy/">Privacy policy</a> · <a href="terms/">Terms of use</a> · <a href="mailto:luunguyen0811@gmail.com">luunguyen0811@gmail.com</a></p>
+</div></footer>
+</body>
+</html>
